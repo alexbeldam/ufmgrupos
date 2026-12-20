@@ -40,7 +40,7 @@ describe("classifyChanges", () => {
 
   it.each([
     ["src/App.tsx"],
-    ["public/favicon.svg"],
+    ["public/favicon.ico"],
     ["index.html"],
     ["vite.config.ts"],
     ["tsconfig.app.json"],

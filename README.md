@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="public/favicon.svg" width="100" alt="UFMGrupos Logo">
+  <img src="public/icon-round.png" width="100" alt="UFMGrupos Logo">
 </p>
 
 <h1 align="center"><strong>UFMGrupos 🎓</strong></h1>
@@ -23,6 +23,7 @@
  <a href="#project-structure">Project Structure</a> |
  <a href="#contributing">Contributing</a> |
  <a href="#deployment">Deployment</a> |
+ <a href="#credits">Credits</a> |
  <a href="#license">License</a>
 </p>
 
@@ -155,6 +156,10 @@ The workflow expects these in the repository settings:
 - **Secrets:** `SUPABASE_ACCESS_TOKEN`, `SUPABASE_DB_PASSWORD`, `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`
 
 Edge Function secrets (`TURNSTILE_SECRET_KEY`, `IP_HASH_SALT`) are set directly on the Supabase project, never from the workflow. A missing variable or secret fails the run with a summary naming it.
+
+<h2 id="credits">🎨 Credits</h2>
+
+The UFMGrupos icon was created by Henrique Neves Alves ([@mooner.out on TikTok](https://www.tiktok.com/@mooner.out)).
 
 <h2 id="license">📄 License</h2>
 
